@@ -1,3 +1,18 @@
 allowBuilds:
   sharp: true
   unrs-resolver: true
+
+# Fijado a la versión más baja que cierra la alerta correspondiente (ver PR).
+minimumReleaseAgeExclude:
+  - minimatch@11.0.12
+
+overrides:
+  "@babel/core@<=7.29.0": "7.29.6"
+  "baseline-browser-mapping@<2.11.0": "2.11.0"
+  "brace-expansion@<1.1.21": "1.1.21"
+  "brace-expansion@>=4.0.0 <5.0.12": "5.0.12"
+  "browserslist@<=4.28.6": "4.28.7"
+  "cross-spawn@>=7.0.0 <7.1.2": "7.1.2"
+  "minimatch@>=7.0.0 <11.0.12": "11.0.12"
+  "source-map-js@<1.2.2": "1.2.2"
+  "zod@<4.6.6": "4.6.6"
